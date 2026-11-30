@@ -170,7 +170,19 @@ try {
       || plugin.manifest.contributes?.sharePublisher,
     );
     const installArgs = ['--state-dir', stateDir, 'plugin', 'install', archiveOut, '--yes', ...(needsTrust ? ['--trusted'] : [])];
-    run(opts.riffet, installArgs);
+    try {
+      const installOut = runCapture(opts.riffet, installArgs);
+      if (installOut.trim()) console.log(installOut.trim());
+    } catch (error) {
+      const detail = `${error?.stdout ?? ''}\n${error?.stderr ?? ''}\n${error?.message ?? ''}`;
+      if (detail.includes('is a built-in plugin')) {
+        console.log(`  skipped install: ${plugin.manifest.id} is still built-in in the pinned host CLI (will verify install after next host release)`);
+      } else {
+        if (error?.stdout) process.stdout.write(error.stdout);
+        if (error?.stderr) process.stderr.write(error.stderr);
+        throw error;
+      }
+    }
   }
 } finally {
   rmSync(scratch, { recursive: true, force: true });

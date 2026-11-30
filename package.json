@@ -15,12 +15,18 @@
     "check": "node scripts/check-plugins.mjs --all"
   },
   "devDependencies": {
+    "@dicebear/core": "10.7.0",
+    "@dicebear/styles": "10.6.0",
     "@riffet/contracts": "https://github.com/riffable/riffet/releases/download/v0.11.0/riffet-contracts-0.6.0.tgz",
     "@riffet/plugin-api": "https://github.com/riffable/riffet/releases/download/v0.11.0/riffet-plugin-api-1.0.0.tgz",
     "@riffet/plugin-web": "https://github.com/riffable/riffet/releases/download/v0.11.0/riffet-plugin-web-1.0.0.tgz",
+    "@types/mdast": "4.0.4",
     "@types/node": "^24.0.0",
+    "remark-gfm": "4.0.1",
+    "remark-parse": "11.0.0",
     "tsx": "4.20.3",
     "typescript": "5.8.3",
+    "unified": "11.0.5",
     "vitest": "4.1.12"
   }
 }

@@ -10,6 +10,9 @@ Public official optional plugins for [Riffet](https://github.com/riffable/riffet
 | `plugins/litellm` | `riffet.litellm` | LiteLLM Proxy gateway adapter and key budget usage |
 | `plugins/share-s3` | `riffet.share-s3` | Share publisher for S3-compatible object storage |
 | `plugins/android` | `riffet.android` | Gradle build, run configurations, device tools, and Logcat views |
+| `plugins/speech-local` | `riffet.speech-local` | Local server speech recognition powered by sherpa-onnx |
+| `plugins/channel-telegram` | `riffet.channel-telegram` | Telegram Bot IM channel with streaming drafts, topics, and inline actions |
+| `plugins/avatars-dicebear` | `riffet.avatars-dicebear` | 11 CC0 DiceBear generated avatar styles for personal profiles |
 | `plugins/request-recorder` | `riffet.request-recorder` | Model gateway request/response recorder (pending host runtime hook support before listing) |
 
 ## Development

@@ -1,0 +1,84 @@
+{
+  "id": "riffet.avatars-dicebear",
+  "vendor": "riffet",
+  "name": "avatars-dicebear",
+  "apiVersion": 1,
+  "version": "1.0.0",
+  "defaultEnabled": true,
+  "title": {
+    "zh-Hans": "DiceBear 头像风格",
+    "en": "DiceBear avatar styles"
+  },
+  "description": {
+    "zh-Hans": "为个人资料提供 11 套 DiceBear 随机头像风格。",
+    "en": "Adds 11 CC0 DiceBear generated avatar styles for personal profiles."
+  },
+  "contributes": {
+    "avatarStyles": [
+      {
+        "id": "riffet.avatars-dicebear/notionists",
+        "title": { "zh-Hans": "Notionists", "en": "Notionists" },
+        "credit": "Remix of „Notionists” (https://heyzoish.gumroad.com/l/notionists) by „Zoish”, licensed under „CC0 1.0” (https://creativecommons.org/publicdomain/zero/1.0/)"
+      },
+      {
+        "id": "riffet.avatars-dicebear/lorelei",
+        "title": { "zh-Hans": "Lorelei", "en": "Lorelei" },
+        "credit": "Remix of „Lorelei” (https://www.figma.com/community/file/1198749693280469639) by „Lisa Wischofsky”, licensed under „CC0 1.0” (https://creativecommons.org/publicdomain/zero/1.0/)"
+      },
+      {
+        "id": "riffet.avatars-dicebear/open-peeps",
+        "title": { "zh-Hans": "Open Peeps", "en": "Open Peeps" },
+        "credit": "Remix of „Open Peeps” (https://www.openpeeps.com/) by „Pablo Stanley”, licensed under „CC0 1.0” (https://creativecommons.org/publicdomain/zero/1.0/)"
+      },
+      {
+        "id": "riffet.avatars-dicebear/line-face",
+        "title": { "zh-Hans": "Line Face", "en": "Line Face" },
+        "credit": "„Line Face” (https://www.dicebear.com) by „DiceBear”, licensed under „CC0 1.0” (https://creativecommons.org/publicdomain/zero/1.0/)"
+      },
+      {
+        "id": "riffet.avatars-dicebear/shadows",
+        "title": { "zh-Hans": "Shadows", "en": "Shadows" },
+        "credit": "„Shadows” (https://www.dicebear.com) by „DiceBear”, licensed under „CC0 1.0” (https://creativecommons.org/publicdomain/zero/1.0/)"
+      },
+      {
+        "id": "riffet.avatars-dicebear/cutouts",
+        "title": { "zh-Hans": "Cutouts", "en": "Cutouts" },
+        "credit": "„Cutouts” (https://www.dicebear.com) by „DiceBear”, licensed under „CC0 1.0” (https://creativecommons.org/publicdomain/zero/1.0/)"
+      },
+      {
+        "id": "riffet.avatars-dicebear/sprouts",
+        "title": { "zh-Hans": "Sprouts", "en": "Sprouts" },
+        "credit": "„Sprouts” (https://www.dicebear.com) by „DiceBear”, licensed under „CC0 1.0” (https://creativecommons.org/publicdomain/zero/1.0/)"
+      },
+      {
+        "id": "riffet.avatars-dicebear/critters",
+        "title": { "zh-Hans": "Critters", "en": "Critters" },
+        "credit": "„Critters” (https://www.dicebear.com) by „DiceBear”, licensed under „CC0 1.0” (https://creativecommons.org/publicdomain/zero/1.0/)"
+      },
+      {
+        "id": "riffet.avatars-dicebear/planets",
+        "title": { "zh-Hans": "Planets", "en": "Planets" },
+        "credit": "„Planets” (https://www.dicebear.com) by „DiceBear”, licensed under „CC0 1.0” (https://creativecommons.org/publicdomain/zero/1.0/)"
+      },
+      {
+        "id": "riffet.avatars-dicebear/landscape",
+        "title": { "zh-Hans": "Landscape", "en": "Landscape" },
+        "credit": "„Landscape” (https://www.dicebear.com) by „DiceBear”, licensed under „CC0 1.0” (https://creativecommons.org/publicdomain/zero/1.0/)"
+      },
+      {
+        "id": "riffet.avatars-dicebear/patchwork",
+        "title": { "zh-Hans": "Patchwork", "en": "Patchwork" },
+        "credit": "„Patchwork” (https://www.dicebear.com) by „DiceBear”, licensed under „CC0 1.0” (https://creativecommons.org/publicdomain/zero/1.0/)"
+      }
+    ]
+  },
+  "entries": {
+    "server": "server/index.mjs"
+  },
+  "hostApi": {
+    "server": "^1"
+  },
+  "activation": [
+    "startup"
+  ]
+}
