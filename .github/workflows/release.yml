@@ -1,0 +1,134 @@
+name: Release Plugin
+
+on:
+  push:
+    tags:
+      - '*/v*.*.*'
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Existing tag, e.g. appearance-paper/v1.0.2
+        required: true
+      publish_market:
+        description: Open a marketplace PR in riffable/riffet
+        type: boolean
+        default: true
+
+concurrency:
+  group: release-${{ inputs.tag || github.ref_name }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+env:
+  TAG: ${{ inputs.tag || github.ref_name }}
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.TAG }}
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Install released Riffet CLI
+        run: |
+          host_version="$(node -p "require('./package.json').riffet.hostVersion")"
+          npm install --global "https://github.com/riffable/riffet/releases/download/v${host_version}/riffet-${host_version}.tgz"
+          riffet-server --version
+      - name: Validate plugin before release
+        run: |
+          plugin_name="${TAG%%/v*}"
+          node scripts/check-plugins.mjs "$plugin_name" --riffet riffet-server
+      - name: Pack plugin release artifact
+        id: pack
+        run: |
+          node scripts/release-plugin.mjs --tag "$TAG" --out build/release --meta build/meta.json --riffet riffet-server
+          {
+            echo "id=$(node -p "require('./build/meta.json').id")"
+            echo "name=$(node -p "require('./build/meta.json').name")"
+            echo "version=$(node -p "require('./build/meta.json').version")"
+            echo "archive_name=$(node -p "require('./build/meta.json').archiveName")"
+            echo "integrity=$(node -p "require('./build/meta.json').integrity")"
+          } >> "$GITHUB_OUTPUT"
+      - name: Create or verify GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PLUGIN_ID: ${{ steps.pack.outputs.id }}
+          PLUGIN_NAME: ${{ steps.pack.outputs.name }}
+          VERSION: ${{ steps.pack.outputs.version }}
+          ARCHIVE_NAME: ${{ steps.pack.outputs.archive_name }}
+          INTEGRITY: ${{ steps.pack.outputs.integrity }}
+        run: |
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            body="$(gh release view "$TAG" --json body --jq .body)"
+            recorded="$(printf '%s\n' "$body" | sed -n 's/^Integrity: `\(sha256-[0-9a-f]*\)`$/\1/p' | head -n 1)"
+            if [ -n "$recorded" ] && [ "$recorded" != "$INTEGRITY" ]; then
+              echo "::error::Release $TAG is already published with integrity $recorded, but this build produced $INTEGRITY. Bump the version instead."
+              exit 1
+            fi
+            if gh release view "$TAG" --json assets --jq '.assets[].name' | grep -Fxq "$ARCHIVE_NAME"; then
+              echo "Release $TAG already has $ARCHIVE_NAME with matching integrity ($INTEGRITY); keeping published assets."
+            else
+              gh release upload "$TAG" "build/release/$ARCHIVE_NAME" build/release/SHA256SUMS --clobber
+            fi
+          else
+            printf 'Official Riffet plugin release for `%s` (`plugins/%s`).\n\n- Version: `%s`\n- Archive: `%s`\nIntegrity: `%s`\n' \
+              "$PLUGIN_ID" "$PLUGIN_NAME" "$VERSION" "$ARCHIVE_NAME" "$INTEGRITY" > "$RUNNER_TEMP/notes.md"
+            gh release create "$TAG" "build/release/$ARCHIVE_NAME" build/release/SHA256SUMS \
+              --verify-tag \
+              --title "$PLUGIN_ID v$VERSION" \
+              --notes-file "$RUNNER_TEMP/notes.md"
+          fi
+      - name: Open marketplace PR in riffable/riffet
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.publish_market }}
+        env:
+          MARKET_PR_TOKEN: ${{ secrets.MARKET_PR_TOKEN }}
+          MARKET_REPO: ${{ vars.MARKET_REPO || 'riffable/riffet' }}
+          PLUGIN_ID: ${{ steps.pack.outputs.id }}
+          VERSION: ${{ steps.pack.outputs.version }}
+          INTEGRITY: ${{ steps.pack.outputs.integrity }}
+          REPO_NAME: ${{ github.repository }}
+        run: |
+          if [ -z "$MARKET_PR_TOKEN" ]; then
+            echo "::notice::MARKET_PR_TOKEN is not set; skipped opening the marketplace PR in $MARKET_REPO."
+            mkdir -p "$RUNNER_TEMP/preview-registry"
+            node scripts/prepare-market-pr.mjs --registry "$RUNNER_TEMP/preview-registry" --meta build/meta.json --repo "$REPO_NAME"
+            cat "$RUNNER_TEMP/preview-registry/${PLUGIN_ID}.json"
+            exit 0
+          fi
+          export GH_TOKEN="$MARKET_PR_TOKEN"
+          gh auth setup-git
+          gh repo clone "$MARKET_REPO" "$RUNNER_TEMP/market" -- --depth 1
+          branch="plugins/${PLUGIN_ID}-${VERSION}"
+          git -C "$RUNNER_TEMP/market" checkout -B "$branch"
+          node scripts/prepare-market-pr.mjs --registry "$RUNNER_TEMP/market/site/plugins/registry" --meta build/meta.json --repo "$REPO_NAME"
+          cd "$RUNNER_TEMP/market"
+          if git diff --quiet -- "site/plugins/registry/${PLUGIN_ID}.json" && [ -z "$(git ls-files --others --exclude-standard -- "site/plugins/registry/${PLUGIN_ID}.json")" ]; then
+            echo "Marketplace record is already up to date."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "site/plugins/registry/${PLUGIN_ID}.json"
+          git commit -m "chore(market): publish ${PLUGIN_ID} ${VERSION}"
+          git push --force-with-lease origin "$branch"
+          if gh pr list --repo "$MARKET_REPO" --head "$branch" --state open --json number --jq '.[0].number' | grep -q '[0-9]'; then
+            echo "Updated existing marketplace PR on branch $branch."
+          else
+            printf 'Publishes `%s` `%s` from [%s@%s](https://github.com/%s/releases/tag/%s).\n\n- Integrity: `%s`\n' \
+              "$PLUGIN_ID" "$VERSION" "$REPO_NAME" "$TAG" "$REPO_NAME" "$TAG" "$INTEGRITY" > "$RUNNER_TEMP/pr-body.md"
+            gh pr create --repo "$MARKET_REPO" \
+              --head "$branch" \
+              --base main \
+              --title "chore(market): publish ${PLUGIN_ID} ${VERSION}" \
+              --body-file "$RUNNER_TEMP/pr-body.md"
+          fi
