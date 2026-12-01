@@ -1,10 +1,10 @@
 import { posix } from 'node:path';
 import type { PluginHost, ProjectContext, TaskProvider } from '@riffet/plugin-api';
 import { parseAndroidLog } from './diagnostics.js';
-import { GRADLE_LOG, type ActionSpec } from './gradle.js';
+import { GRADLE_LOG, projectChoiceFields, resolveWorkspaceTarget, type ActionSpec } from './gradle.js';
 import { gradleBuilds } from './project.js';
 import { scriptFile } from './scripts.js';
-import { ownerOf, readerOf } from './workspaces.js';
+import { ownerOf, readerOf, registered } from './workspaces.js';
 
 export const CONFIGS_PROVIDER = 'riffet.android/configs';
 
@@ -190,14 +190,36 @@ export function configsProvider(host: PluginHost): TaskProvider {
   return {
     id: CONFIGS_PROVIDER,
     async detect(project) {
-      return (await runConfigurations(project)).length > 0;
+      if ((await runConfigurations(project)).length > 0) return true;
+      const builds = await gradleBuilds(project);
+      return builds.some(build => Boolean(build.handler?.configActions));
     },
     async actions(project) {
-      return (await runConfigurations(project)).map((config): ActionSpec => ({
+      const [configs, builds] = await Promise.all([runConfigurations(project), gradleBuilds(project)]);
+      const listed = configs.map((config): ActionSpec => ({
         id: config.id, title: term(config.name), group: config.folder ? term(config.folder) : OTHER, icon: icon(config.name), log: GRADLE_LOG,
       }));
+      const handlers = [...new Set(builds.flatMap(build => (build.handler?.configActions ? [build.handler] : [])))];
+      if (!handlers.length) return listed;
+      const field = await projectChoiceFields(host, project);
+      const extra: ActionSpec[] = [];
+      for (const handler of handlers) {
+        const owned = builds.filter(build => build.handler === handler).map(build => ({ root: build.root, apps: build.apps }));
+        extra.push(...(await Promise.resolve(handler.configActions?.({ project, builds: owned, field })).catch(() => undefined) ?? []) as ActionSpec[]);
+      }
+      return [...listed, ...extra];
     },
-    async plan(actionId, _params, project) {
+    async plan(actionId, params, project) {
+      const extras = registered().flatMap(handler => handler.configExtra ?? []);
+      if (extras.includes(actionId)) {
+        const { owner, target } = await resolveWorkspaceTarget(host, params, project);
+        if (!owner?.configExtra?.includes(actionId) || !owner.planConfig) {
+          throw host.error('ANDROID_ACTION_UNAVAILABLE', 'This action is not available for this build', 409);
+        }
+        const planned = await owner.planConfig(actionId, target);
+        if (!planned) throw host.error('ANDROID_ACTION_UNAVAILABLE', 'This action is not available for this build', 409);
+        return planned;
+      }
       const config = (await runConfigurations(project)).find(item => item.id === actionId);
       if (!config) throw host.error('ANDROID_CONFIGURATION_UNKNOWN', `No run configuration ${actionId} in this project`, 409);
       const command = config.text ? [...config.command, await scriptFile(host, config.text)] : config.command;

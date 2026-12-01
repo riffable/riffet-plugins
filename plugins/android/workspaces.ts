@@ -43,6 +43,8 @@ export interface WorkspaceHandler {
   detect(project: ProjectContext, root: string): Promise<boolean>;
   /** The apps and variants to offer for an owned build instead of `found`. */
   apps?(project: ProjectContext, root: string, found: AppModule[]): Promise<AppModule[]>;
+  /** Hides the generic `riffet.android/gradle` build view for owned builds (e.g. when Run Configurations replace it). */
+  hideGradle?: boolean;
   /** Actions of this plugin that an owned build does not offer. */
   removes?: readonly string[];
   /** Ids of the extra actions `actions` may list, so a request for one on another build is refused as unavailable. */
@@ -51,6 +53,12 @@ export interface WorkspaceHandler {
   actions?(context: WorkspaceActionsContext): Promise<ActionSpec[]>;
   /** The plan of an extra action, or of this plugin's own action to plan differently; `undefined` keeps the default plan. */
   plan?(actionId: string, target: WorkspaceTarget): Promise<TaskPlan | undefined>;
+  /** Ids of the extra actions `configActions` may list on the `riffet.android/configs` provider. */
+  configExtra?: readonly string[];
+  /** Extra actions added to the `riffet.android/configs` provider (e.g. a workspace sync action beside Run Configurations). */
+  configActions?(context: WorkspaceActionsContext): Promise<ActionSpec[]>;
+  /** The plan of a `configExtra` action on `riffet.android/configs`. */
+  planConfig?(actionId: string, target: WorkspaceTarget): Promise<TaskPlan | undefined>;
   /** Reads a log after, or instead of, `parse`, this plugin's own reader. Applied to every log, so it must leave logs it does not recognise alone. */
   diagnostics?(log: string, context: DiagnosticsContext, parse: DiagnosticsParser): TaskDiagnostic[] | Promise<TaskDiagnostic[]>;
   /** Wraps the command of a run configuration of an owned project. */

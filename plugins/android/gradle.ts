@@ -116,11 +116,6 @@ const LABELS: Record<Choice, TaskParamField['label']> = {
   device: { 'zh-Hans': 'Device', en: 'Device' },
 };
 
-/** A Gradle project with an Android application, at the root or one or two directories down. */
-async function detect(project: ProjectContext): Promise<boolean> {
-  return (await gradleBuilds(project)).length > 0;
-}
-
 async function choices(host: PluginHost, project: ProjectContext): Promise<Record<Choice, string[]>> {
   const builds = await gradleBuilds(project);
   const app = builds[0]?.apps[0];
@@ -190,13 +185,31 @@ const workspaceTarget = (host: PluginHost, target: Target, params: TaskParams): 
   script: async (text, ...args) => ({ file: 'sh', args: [await scriptFile(host, text), ...args] }),
 });
 
+/** Resolves a `WorkspaceTarget` and its owning handler for `configsProvider` extra actions. */
+export async function resolveWorkspaceTarget(host: PluginHost, params: TaskParams, project: ProjectContext) {
+  const found = await target(host, params, project);
+  return { owner: found.build.handler, target: workspaceTarget(host, found, params) };
+}
+
+/** Shared choice fields for a project's Gradle builds, reused by `configsProvider` extra actions. */
+export async function projectChoiceFields(host: PluginHost, project: ProjectContext) {
+  const options = await choices(host, project);
+  return (key: Choice) => field(key, options[key]);
+}
+
 function provider(host: PluginHost, id: string): TaskProvider {
   const offered = ACTIONS[id]!;
   return {
     id,
-    detect,
+    async detect(project) {
+      const builds = await gradleBuilds(project);
+      if (id === GRADLE_PROVIDER) return builds.some(build => !build.handler?.hideGradle);
+      return builds.length > 0;
+    },
     async actions(project) {
-      const [builds, options] = await Promise.all([gradleBuilds(project), choices(host, project)]);
+      const [allBuilds, options] = await Promise.all([gradleBuilds(project), choices(host, project)]);
+      const builds = id === GRADLE_PROVIDER ? allBuilds.filter(build => !build.handler?.hideGradle) : allBuilds;
+      if (id === GRADLE_PROVIDER && builds.length === 0) return [];
       // An action a handler removes is left out when every build is owned by a handler that removes it.
       const available = (action: ActionId): boolean => builds.length === 0 || builds.some(build => !build.handler?.removes?.includes(action));
       const listed = offered.filter(available).map((action): ActionSpec => {
@@ -217,6 +230,9 @@ function provider(host: PluginHost, id: string): TaskProvider {
       if (!offered.includes(actionId as ActionId) && !extras.includes(actionId)) throw new Error(`Unknown action ${actionId}`);
       const found = await target(host, params, project);
       const owner = found.build.handler;
+      if (id === GRADLE_PROVIDER && owner?.hideGradle) {
+        throw host.error('ANDROID_ACTION_UNAVAILABLE', 'This action is not available for this build', 409);
+      }
       if (owner ? owner.removes?.includes(actionId) || (extras.includes(actionId) && !owner.extra?.includes(actionId)) : extras.includes(actionId)) {
         throw host.error('ANDROID_ACTION_UNAVAILABLE', 'This action is not available for this build', 409);
       }
