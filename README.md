@@ -65,4 +65,6 @@ Each plugin is released independently with a tag of the form `<name>/v<version>`
    git tag -a appearance-paper/v1.0.2 -m "appearance-paper v1.0.2"
    git push origin appearance-paper/v1.0.2
    ```
-3. The Release workflow validates the plugin, packs the archive with `riffet plugin pack`, publishes the GitHub Release (checking integrity on retries), and opens a marketplace PR in [`riffable/riffet`](https://github.com/riffable/riffet) updating `site/plugins/registry/<id>.json`.
+3. The Release workflow validates the plugin, packs the archive with `riffet plugin pack`, publishes the GitHub Release (checking integrity on retries), and has [`riffable/riffet`](https://github.com/riffable/riffet) rebuild the marketplace; the new version can be installed a few minutes later.
+
+Before a new plugin's first release, add a `releases` record for it to `site/plugins/registry/` in the main repository; later versions need no change there.

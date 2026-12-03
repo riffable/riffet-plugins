@@ -10,7 +10,7 @@ on:
         description: Existing tag, e.g. appearance-paper/v1.0.2
         required: true
       publish_market:
-        description: Open a marketplace PR in riffable/riffet
+        description: Rebuild the marketplace in riffable/riffet
         type: boolean
         default: true
 
@@ -88,47 +88,18 @@ jobs:
               --title "$PLUGIN_ID v$VERSION" \
               --notes-file "$RUNNER_TEMP/notes.md"
           fi
-      - name: Open marketplace PR in riffable/riffet
+      # The marketplace lists every release tagged <name>/vX.Y.Z (riffable/riffet site/plugins/registry, `releases`
+      # records), so publishing is a rebuild of its site. The token needs only Actions write on riffable/riffet;
+      # without it the new version is listed by the site's daily build.
+      - name: Rebuild the marketplace in riffable/riffet
         if: ${{ github.event_name != 'workflow_dispatch' || inputs.publish_market }}
         env:
-          MARKET_PR_TOKEN: ${{ secrets.MARKET_PR_TOKEN }}
+          GH_TOKEN: ${{ secrets.RIFFET_PAGES_TOKEN }}
           MARKET_REPO: ${{ vars.MARKET_REPO || 'riffable/riffet' }}
-          PLUGIN_ID: ${{ steps.pack.outputs.id }}
-          VERSION: ${{ steps.pack.outputs.version }}
-          INTEGRITY: ${{ steps.pack.outputs.integrity }}
-          REPO_NAME: ${{ github.repository }}
         run: |
-          if [ -z "$MARKET_PR_TOKEN" ]; then
-            echo "::notice::MARKET_PR_TOKEN is not set; skipped opening the marketplace PR in $MARKET_REPO."
-            mkdir -p "$RUNNER_TEMP/preview-registry"
-            node scripts/prepare-market-pr.mjs --registry "$RUNNER_TEMP/preview-registry" --meta build/meta.json --repo "$REPO_NAME"
-            cat "$RUNNER_TEMP/preview-registry/${PLUGIN_ID}.json"
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::notice::RIFFET_PAGES_TOKEN is not set; $MARKET_REPO lists this release at its next daily build."
             exit 0
           fi
-          export GH_TOKEN="$MARKET_PR_TOKEN"
-          gh auth setup-git
-          gh repo clone "$MARKET_REPO" "$RUNNER_TEMP/market" -- --depth 1
-          branch="plugins/${PLUGIN_ID}-${VERSION}"
-          git -C "$RUNNER_TEMP/market" checkout -B "$branch"
-          node scripts/prepare-market-pr.mjs --registry "$RUNNER_TEMP/market/site/plugins/registry" --meta build/meta.json --repo "$REPO_NAME"
-          cd "$RUNNER_TEMP/market"
-          if git diff --quiet -- "site/plugins/registry/${PLUGIN_ID}.json" && [ -z "$(git ls-files --others --exclude-standard -- "site/plugins/registry/${PLUGIN_ID}.json")" ]; then
-            echo "Marketplace record is already up to date."
-            exit 0
-          fi
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add "site/plugins/registry/${PLUGIN_ID}.json"
-          git commit -m "chore(market): publish ${PLUGIN_ID} ${VERSION}"
-          git push --force-with-lease origin "$branch"
-          if gh pr list --repo "$MARKET_REPO" --head "$branch" --state open --json number --jq '.[0].number' | grep -q '[0-9]'; then
-            echo "Updated existing marketplace PR on branch $branch."
-          else
-            printf 'Publishes `%s` `%s` from [%s@%s](https://github.com/%s/releases/tag/%s).\n\n- Integrity: `%s`\n' \
-              "$PLUGIN_ID" "$VERSION" "$REPO_NAME" "$TAG" "$REPO_NAME" "$TAG" "$INTEGRITY" > "$RUNNER_TEMP/pr-body.md"
-            gh pr create --repo "$MARKET_REPO" \
-              --head "$branch" \
-              --base main \
-              --title "chore(market): publish ${PLUGIN_ID} ${VERSION}" \
-              --body-file "$RUNNER_TEMP/pr-body.md"
-          fi
+          gh workflow run pages.yml --repo "$MARKET_REPO" --ref main
+          echo "Requested a Pages build of $MARKET_REPO."

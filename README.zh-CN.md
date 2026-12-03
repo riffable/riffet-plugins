@@ -65,4 +65,6 @@ pnpm check
    git tag -a appearance-paper/v1.0.2 -m "appearance-paper v1.0.2"
    git push origin appearance-paper/v1.0.2
    ```
-3. Release 工作流会自动校验插件、调用 `riffet plugin pack` 打包、发布 GitHub Release（重试时核对完整性摘要），并向 [`riffable/riffet`](https://github.com/riffable/riffet) 提交更新 `site/plugins/registry/<id>.json` 的市场 PR。
+3. Release 工作流会自动校验插件、调用 `riffet plugin pack` 打包、发布 GitHub Release（重试时核对完整性摘要），再触发 [`riffable/riffet`](https://github.com/riffable/riffet) 重新构建市场，新版本几分钟后可安装。
+
+新增插件第一次发版前，在主仓 `site/plugins/registry/` 加一条 `releases` 记录，之后的版本不用再改主仓。
