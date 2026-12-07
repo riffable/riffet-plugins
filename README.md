@@ -27,6 +27,8 @@ Each plugin is versioned and released independently here and distributed through
 | [`plugins/speech-local`](plugins/speech-local) | `riffet.speech-local` | Offline server speech recognition powered by sherpa-onnx | [View](https://riffable.github.io/riffet/plugins/#/riffet.speech-local) |
 | [`plugins/channel-telegram`](plugins/channel-telegram) | `riffet.channel-telegram` | Telegram Bot IM channel with streaming drafts, topics, and inline actions | [View](https://riffable.github.io/riffet/plugins/#/riffet.channel-telegram) |
 | [`plugins/avatars-dicebear`](plugins/avatars-dicebear) | `riffet.avatars-dicebear` | 11 CC0 DiceBear generated avatar styles for personal profiles | [View](https://riffable.github.io/riffet/plugins/#/riffet.avatars-dicebear) |
+| [`plugins/icon-packs`](plugins/icon-packs) | `riffet.icon-packs` | 7 monochrome icon packs (Phosphor, Tabler, Material Symbols, Fluent, Octicons, MDI, Remix Icon) | — |
+| [`plugins/diagrams`](plugins/diagrams) | `riffet.diagrams` | Offline diagram renderers for D2, PlantUML, Graphviz, and Vega / Vega-Lite | — |
 | [`plugins/request-recorder`](plugins/request-recorder) | `riffet.request-recorder` | Model gateway request/response recorder *(unlisted pending host runtime hook support)* | — |
 
 ## Repository Scope

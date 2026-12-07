@@ -1,0 +1,52 @@
+{
+  "id": "riffet.diagrams",
+  "vendor": "Riffet",
+  "name": "Diagrams",
+  "apiVersion": 1,
+  "version": "1.0.0",
+  "defaultEnabled": true,
+  "title": {
+    "zh-Hans": "扩展图表",
+    "en": "Extra Diagrams"
+  },
+  "description": {
+    "zh-Hans": "为代码围栏与文件预览提供 D2、PlantUML、Graphviz 和 Vega / Vega-Lite 离线渲染。",
+    "en": "Offline rendering for D2, PlantUML, Graphviz, and Vega / Vega-Lite diagrams in fenced code blocks and file previews."
+  },
+  "contributes": {
+    "diagrams": [
+      {
+        "id": "riffet.diagrams/d2",
+        "title": { "zh-Hans": "D2", "en": "D2" },
+        "languages": ["d2"],
+        "extensions": ["d2"],
+        "script": "assets/d2.js",
+        "wasm": true
+      },
+      {
+        "id": "riffet.diagrams/plantuml",
+        "title": { "zh-Hans": "PlantUML", "en": "PlantUML" },
+        "languages": ["plantuml", "puml", "uml", "wsd"],
+        "extensions": ["plantuml", "puml", "wsd"],
+        "script": "assets/plantuml.js",
+        "wasm": true
+      },
+      {
+        "id": "riffet.diagrams/dot",
+        "title": { "zh-Hans": "Graphviz", "en": "Graphviz" },
+        "languages": ["dot", "graphviz", "gv"],
+        "extensions": ["dot", "gv"],
+        "script": "assets/dot.js",
+        "wasm": true
+      },
+      {
+        "id": "riffet.diagrams/vega",
+        "title": { "zh-Hans": "Vega / Vega-Lite", "en": "Vega / Vega-Lite" },
+        "languages": ["vega", "vega-lite", "vegalite", "vl"],
+        "extensions": ["vega", "vl"],
+        "fileSuffixes": [".vega.json", ".vl.json", ".vega-lite.json"],
+        "script": "assets/vega.js"
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "riffet.icon-packs",
+  "vendor": "Riffet",
+  "name": "Icon Packs",
+  "apiVersion": 1,
+  "version": "1.0.0",
+  "defaultEnabled": true,
+  "title": { "zh-Hans": "图标包合集", "en": "Icon Packs" },
+  "description": {
+    "zh-Hans": "包含 Phosphor、Tabler、Material Symbols、Fluent、Octicons、Material Design Icons 和 Remix Icon 七套界面图标。",
+    "en": "Adds Phosphor, Tabler, Material Symbols, Fluent, Octicons, Material Design Icons, and Remix Icon to the interface."
+  },
+  "contributes": {
+    "appearance": {
+      "iconPacks": [
+        {
+          "id": "riffet.icon-packs/phosphor",
+          "title": { "zh-Hans": "Phosphor", "en": "Phosphor" },
+          "asset": "assets/phosphor.json"
+        },
+        {
+          "id": "riffet.icon-packs/tabler",
+          "title": { "zh-Hans": "Tabler", "en": "Tabler" },
+          "asset": "assets/tabler.json"
+        },
+        {
+          "id": "riffet.icon-packs/material-symbols",
+          "title": { "zh-Hans": "Material Symbols", "en": "Material Symbols" },
+          "asset": "assets/material-symbols.json"
+        },
+        {
+          "id": "riffet.icon-packs/fluent",
+          "title": { "zh-Hans": "Fluent", "en": "Fluent" },
+          "asset": "assets/fluent.json"
+        },
+        {
+          "id": "riffet.icon-packs/octicons",
+          "title": { "zh-Hans": "Octicons", "en": "Octicons" },
+          "asset": "assets/octicons.json"
+        },
+        {
+          "id": "riffet.icon-packs/mdi",
+          "title": { "zh-Hans": "Material Design Icons", "en": "Material Design Icons" },
+          "asset": "assets/mdi.json"
+        },
+        {
+          "id": "riffet.icon-packs/remix",
+          "title": { "zh-Hans": "Remix Icon", "en": "Remix Icon" },
+          "asset": "assets/remix.json"
+        }
+      ]
+    }
+  }
+}
