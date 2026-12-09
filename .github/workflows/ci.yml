@@ -28,6 +28,9 @@ jobs:
           node-version-file: .node-version
           cache: pnpm
       - run: pnpm install --frozen-lockfile
+      - name: Install plugins with their own lockfile
+        # Their build sources (bundled into committed assets) are type-checked with the rest.
+        run: for lock in plugins/*/pnpm-lock.yaml; do pnpm --dir "$(dirname "$lock")" install --frozen-lockfile; done
       - name: Install released Riffet CLI
         run: |
           host_version="$(node -p "require('./package.json').riffet.hostVersion")"
