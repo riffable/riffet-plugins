@@ -1,0 +1,2963 @@
+{
+  "version": 1,
+  "icons": {
+    "Activity": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M3 12h4l3 8l4 -16l3 8h4",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "AppWindow": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M3 5m0 2a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2z",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M6 8h.01",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M9 8h.01",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Archive": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M3 4m0 2a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v0a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2z",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-10",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M10 12l4 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "ArchiveRestore": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M8 4h11a2 2 0 1 1 0 4h-7m-4 0h-3a2 2 0 0 1 -.826 -3.822",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 1.824 -1.18m.176 -3.82v-7",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M10 12h2",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M3 3l18 18",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "ArrowDown": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M12 5l0 14",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M18 13l-6 6",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M6 13l6 6",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "ArrowLeft": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M5 12l14 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M5 12l6 6",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M5 12l6 -6",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "ArrowRightLeft": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M7 10h14l-4 -4",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M17 14h-14l4 4",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Bell": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M10 5a2 2 0 1 1 4 0a7 7 0 0 1 4 6v3a4 4 0 0 0 2 3h-16a4 4 0 0 0 2 -3v-3a7 7 0 0 1 4 -6",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M9 17v1a3 3 0 0 0 6 0v-1",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Blend": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M9.183 6.117a6 6 0 1 0 4.511 3.986",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M14.813 17.883a6 6 0 1 0 -4.496 -3.954",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Bookmark": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M18 7v14l-6 -4l-6 4v-14a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4z",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Bot": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M6 4m0 2a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v4a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2z",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M12 2v2",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M9 12v9",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M15 12v9",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M5 16l4 -2",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M15 14l4 2",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M9 18h6",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M10 8v.01",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M14 8v.01",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Brain": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M15.5 13a3.5 3.5 0 0 0 -3.5 3.5v1a3.5 3.5 0 0 0 7 0v-1.8",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M8.5 13a3.5 3.5 0 0 1 3.5 3.5v1a3.5 3.5 0 0 1 -7 0v-1.8",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M17.5 16a3.5 3.5 0 0 0 0 -7h-.5",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M19 9.3v-2.8a3.5 3.5 0 0 0 -7 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M6.5 16a3.5 3.5 0 0 1 0 -7h.5",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M5 9.3v-2.8a3.5 3.5 0 0 1 7 0v10",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Branch": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M7 18m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M7 6m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M17 6m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M7 8l0 8",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M9 18h6a2 2 0 0 0 2 -2v-5",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M14 14l3 -3l3 3",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Bug": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M9 9v-1a3 3 0 0 1 6 0v1",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M8 9h8a6 6 0 0 1 1 3v3a5 5 0 0 1 -10 0v-3a6 6 0 0 1 1 -3",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M3 13l4 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M17 13l4 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M12 20l0 -6",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M4 19l3.35 -2",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M20 19l-3.35 -2",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M4 7l3.75 2.4",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M20 7l-3.75 2.4",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Chart": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M3 13a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M15 9a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M9 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M4 20h14",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Check": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M5 12l5 5l10 -10",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "ChevronDown": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M6 9l6 6l6 -6",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "ChevronLeft": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M15 6l-6 6l6 6",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "ChevronRight": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M9 6l6 6l-6 6",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "ChevronsUpDown": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M8 9l4 -4l4 4",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M16 15l-4 4l-4 -4",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Circle": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "CircleAlert": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M12 8v4",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M12 16h.01",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "CircleCheck": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M9 12l2 2l4 -4",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "CircleDashed": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M8.56 3.69a9 9 0 0 0 -2.92 1.95",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M3.69 8.56a9 9 0 0 0 -.69 3.44",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M3.69 15.44a9 9 0 0 0 1.95 2.92",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M8.56 20.31a9 9 0 0 0 3.44 .69",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M15.44 20.31a9 9 0 0 0 2.92 -1.95",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M20.31 15.44a9 9 0 0 0 .69 -3.44",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M20.31 8.56a9 9 0 0 0 -1.95 -2.92",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M15.44 3.69a9 9 0 0 0 -3.44 -.69",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Clock": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M12 7v5l3 3",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Close": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M18 6l-12 12",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M6 6l12 12",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Copy": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M7 7m0 2.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667z",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Dices": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M3 3m0 2a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2z",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M8 8.5A0.5 0.5 0 1 0 9 8.5A0.5 0.5 0 1 0 8 8.5Z",
+          "fill": true,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M15 8.5A0.5 0.5 0 1 0 16 8.5A0.5 0.5 0 1 0 15 8.5Z",
+          "fill": true,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M15 15.5A0.5 0.5 0 1 0 16 15.5A0.5 0.5 0 1 0 15 15.5Z",
+          "fill": true,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M8 15.5A0.5 0.5 0 1 0 9 15.5A0.5 0.5 0 1 0 8 15.5Z",
+          "fill": true,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M11.5 12A0.5 0.5 0 1 0 12.5 12A0.5 0.5 0 1 0 11.5 12Z",
+          "fill": true,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Download": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-2",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M7 11l5 5l5 -5",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M12 4l0 12",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Ellipsis": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M5 12m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M12 12m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M19 12m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Error": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M10 10l4 4m0 -4l-4 4",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "ExternalLink": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M12 6h-6a2 2 0 0 0 -2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-6",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M11 13l9 -9",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M15 4h5v5",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Eye": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M21 12c-2.4 4 -5.4 6 -9 6c-3.6 0 -6.6 -2 -9 -6c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "FilePenLine": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M14 3v4a1 1 0 0 0 1 1h4",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2z",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M10 18l5 -5a1.414 1.414 0 0 0 -2 -2l-5 5v2h2z",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "FileText": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M14 3v4a1 1 0 0 0 1 1h4",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2z",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M9 9l1 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M9 13l6 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M9 17l6 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Filter": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M4 4h16v2.172a2 2 0 0 1 -.586 1.414l-4.414 4.414v7l-6 2v-8.5l-4.48 -4.928a2 2 0 0 1 -.52 -1.345v-2.227z",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Folder": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M5 4h4l3 3h7a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-11a2 2 0 0 1 2 -2",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "FolderOpen": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M5 19l2.757 -7.351a1 1 0 0 1 .936 -.649h12.307a1 1 0 0 1 .986 1.164l-.996 5.211a2 2 0 0 1 -1.964 1.625h-14.026a2 2 0 0 1 -2 -2v-11a2 2 0 0 1 2 -2h4l3 3h7a2 2 0 0 1 2 2v2",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "FolderPlus": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M12 19h-7a2 2 0 0 1 -2 -2v-11a2 2 0 0 1 2 -2h4l3 3h7a2 2 0 0 1 2 2v3.5",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M16 19h6",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M19 16v6",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Globe": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M3.6 9h16.8",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M3.6 15h16.8",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M11.5 3a17 17 0 0 0 0 18",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M12.5 3a17 17 0 0 1 0 18",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "House": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M5 12l-2 0l9 -9l9 9l-2 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Image": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M15 8h.01",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M3 6a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v12a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3v-12z",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M3 16l5 -5c.928 -.893 2.072 -.893 3 0l5 5",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M14 14l1 -1c.928 -.893 2.072 -.893 3 0l3 3",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Info": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M12 9h.01",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M11 12h1v4h1",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Keyboard": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M2 6m0 2a2 2 0 0 1 2 -2h16a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-16a2 2 0 0 1 -2 -2z",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M6 10l0 .01",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M10 10l0 .01",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M14 10l0 .01",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M18 10l0 .01",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M6 14l0 .01",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M18 14l0 .01",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M10 14l4 .01",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Layers": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M8 4m0 2a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2z",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M4 8m0 2a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2z",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "LayoutPanelTop": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M4 4m0 2a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2z",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M4 9l16 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Link": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M9 15l6 -6",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M11 6l.463 -.536a5 5 0 0 1 7.071 7.072l-.534 .464",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M13 18l-.397 .534a5.068 5.068 0 0 1 -7.127 0a4.972 4.972 0 0 1 0 -7.071l.524 -.463",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "ListTodo": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M3.5 5.5l1.5 1.5l2.5 -2.5",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M3.5 11.5l1.5 1.5l2.5 -2.5",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M3.5 17.5l1.5 1.5l2.5 -2.5",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M11 6l9 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M11 12l9 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M11 18l9 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Menu": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M4 6l16 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M4 12l16 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M4 18l16 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Message": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M8 9h8",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M8 13h6",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M18 4a3 3 0 0 1 3 3v8a3 3 0 0 1 -3 3h-5l-5 3v-3h-2a3 3 0 0 1 -3 -3v-8a3 3 0 0 1 3 -3h12z",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "MessageCircle": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M8 9h8",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M8 13h6",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M18 4a3 3 0 0 1 3 3v8a3 3 0 0 1 -3 3h-5l-5 3v-3h-2a3 3 0 0 1 -3 -3v-8a3 3 0 0 1 3 -3h12z",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "MessageQuestion": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M8 9h8",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M8 13h6",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M14 18h-1l-5 3v-3h-2a3 3 0 0 1 -3 -3v-8a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v4.5",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M19 22v.01",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M19 19a2.003 2.003 0 0 0 .914 -3.782a1.98 1.98 0 0 0 -2.414 .483",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "MessageSquarePlus": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M8 9h8",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M8 13h6",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M12.01 18.594l-4.01 2.406v-3h-2a3 3 0 0 1 -3 -3v-8a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v5.5",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M16 19h6",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M19 16v6",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "MessageSquarePlusFilled": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M8 9h8",
+          "fill": false,
+          "strokeWidth": 2.5,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M8 13h6",
+          "fill": false,
+          "strokeWidth": 2.5,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M12.01 18.594l-4.01 2.406v-3h-2a3 3 0 0 1 -3 -3v-8a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v5.5",
+          "fill": false,
+          "strokeWidth": 2.5,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M16 19h6",
+          "fill": false,
+          "strokeWidth": 2.5,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M19 16v6",
+          "fill": false,
+          "strokeWidth": 2.5,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Mic": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M9 2m0 3a3 3 0 0 1 3 -3h0a3 3 0 0 1 3 3v5a3 3 0 0 1 -3 3h0a3 3 0 0 1 -3 -3z",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M5 10a7 7 0 0 0 14 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M8 21l8 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M12 17l0 4",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Monitor": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M3 5a1 1 0 0 1 1 -1h16a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1v-10z",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M7 20h10",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M9 16v4",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M15 16v4",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Moon": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "OctagonX": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M3 5a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-14z",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M9 9l6 6m0 -6l-6 6",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Palette": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M12 21a9 9 0 0 1 0 -18c4.97 0 9 3.582 9 8c0 1.06 -.474 2.078 -1.318 2.828c-.844 .75 -1.989 1.172 -3.182 1.172h-2.5a2 2 0 0 0 -1 3.75a1.3 1.3 0 0 1 -1 2.25",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M8.5 10.5m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M12.5 7.5m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M16.5 10.5m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Pencil": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M13.5 6.5l4 4",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Pin": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M15 4.5l-4 4l-4 1.5l-1.5 1.5l7 7l1.5 -1.5l1.5 -4l4 -4",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M9 15l-4.5 4.5",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M14.5 4l5.5 5.5",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "PinOff": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M3 3l18 18",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M15 4.5l-3.249 3.249m-2.57 1.433l-2.181 .818l-1.5 1.5l7 7l1.5 -1.5l.82 -2.186m1.43 -2.563l3.25 -3.251",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M9 15l-4.5 4.5",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M14.5 4l5.5 5.5",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Plus": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M12 5l0 14",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M5 12l14 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Pointer": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M7.904 17.563a1.2 1.2 0 0 0 2.228 .308l2.09 -3.093l4.907 4.907a1.067 1.067 0 0 0 1.509 0l1.047 -1.047a1.067 1.067 0 0 0 0 -1.509l-4.907 -4.907l3.113 -2.09a1.2 1.2 0 0 0 -.309 -2.228l-13.582 -3.904l3.904 13.563z",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Puzzle": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M4 7h3a1 1 0 0 0 1 -1v-1a2 2 0 0 1 4 0v1a1 1 0 0 0 1 1h3a1 1 0 0 1 1 1v3a1 1 0 0 0 1 1h1a2 2 0 0 1 0 4h-1a1 1 0 0 0 -1 1v3a1 1 0 0 1 -1 1h-3a1 1 0 0 1 -1 -1v-1a2 2 0 0 0 -4 0v1a1 1 0 0 1 -1 1h-3a1 1 0 0 1 -1 -1v-3a1 1 0 0 1 1 -1h1a2 2 0 0 0 0 -4h-1a1 1 0 0 1 -1 -1v-3a1 1 0 0 1 1 -1",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Refresh": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M20 11a8.1 8.1 0 0 0 -15.5 -2m-.5 -4v4h4",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M4 13a8.1 8.1 0 0 0 15.5 2m.5 4v-4h-4",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Repeat": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M4 12v-3a3 3 0 0 1 3 -3h13m-3 -3l3 3l-3 3",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M20 12v3a3 3 0 0 1 -3 3h-13m3 3l-3 -3l3 -3",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Reply": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M9 14l-4 -4l4 -4",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M5 10h11a4 4 0 1 1 0 8h-1",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Search": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M21 21l-6 -6",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Send": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M10 14l11 -11",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M21 3l-6.5 18a.55 .55 0 0 1 -1 0l-3.5 -7l-7 -3.5a.55 .55 0 0 1 0 -1l18 -6.5",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "ServerOff": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M12 12h-6a3 3 0 0 1 -3 -3v-2c0 -1.083 .574 -2.033 1.435 -2.56m3.565 -.44h10a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-2",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M16 12h2a3 3 0 0 1 3 3v2m-1.448 2.568a2.986 2.986 0 0 1 -1.552 .432h-12a3 3 0 0 1 -3 -3v-2a3 3 0 0 1 3 -3h6",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M7 8v.01",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M7 16v.01",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M3 3l18 18",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Settings": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M10.325 4.317c.426 -1.756 2.924 -1.756 3.35 0a1.724 1.724 0 0 0 2.573 1.066c1.543 -.94 3.31 .826 2.37 2.37a1.724 1.724 0 0 0 1.065 2.572c1.756 .426 1.756 2.924 0 3.35a1.724 1.724 0 0 0 -1.066 2.573c.94 1.543 -.826 3.31 -2.37 2.37a1.724 1.724 0 0 0 -2.572 1.065c-.426 1.756 -2.924 1.756 -3.35 0a1.724 1.724 0 0 0 -2.573 -1.066c-1.543 .94 -3.31 -.826 -2.37 -2.37a1.724 1.724 0 0 0 -1.065 -2.572c-1.756 -.426 -1.756 -2.924 0 -3.35a1.724 1.724 0 0 0 1.066 -2.573c-.94 -1.543 .826 -3.31 2.37 -2.37c1 .608 2.296 .07 2.572 -1.065z",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M9 12a3 3 0 1 0 6 0a3 3 0 0 0 -6 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "SettingsFilled": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M14.647 4.081a.724 .724 0 0 0 1.08 .448c2.439 -1.485 5.23 1.305 3.745 3.744a.724 .724 0 0 0 .447 1.08c2.775 .673 2.775 4.62 0 5.294a.724 .724 0 0 0 -.448 1.08c1.485 2.439 -1.305 5.23 -3.744 3.745a.724 .724 0 0 0 -1.08 .447c-.673 2.775 -4.62 2.775 -5.294 0a.724 .724 0 0 0 -1.08 -.448c-2.439 1.485 -5.23 -1.305 -3.745 -3.744a.724 .724 0 0 0 -.447 -1.08c-2.775 -.673 -2.775 -4.62 0 -5.294a.724 .724 0 0 0 .448 -1.08c-1.485 -2.439 1.305 -5.23 3.744 -3.745a.722 .722 0 0 0 1.08 -.447c.673 -2.775 4.62 -2.775 5.294 0zm-2.647 4.919a3 3 0 1 0 0 6a3 3 0 0 0 0 -6z",
+          "fill": true,
+          "strokeWidth": 0,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Shapes": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M5 5m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M19 5m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M5 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M19 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M5 7l0 10",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M7 5l10 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M7 19l10 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M19 7l0 10",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Shield": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M12 3a12 12 0 0 0 8.5 3a12 12 0 0 1 -8.5 15a12 12 0 0 1 -8.5 -15a12 12 0 0 0 8.5 -3",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "ShieldHalf": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M12 3a12 12 0 0 0 8.5 3a12 12 0 0 1 -8.5 15a12 12 0 0 1 -8.5 -15a12 12 0 0 0 8.5 -3",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M12 3v18",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Sliders": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M14 6m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M4 6l8 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M16 6l4 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M8 12m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M4 12l2 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M10 12l10 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M17 18m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M4 18l11 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M19 18l1 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Smartphone": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M6 5a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2v-14z",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M11 4h2",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M12 17v.01",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "SquareKanban": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M4 4l6 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M14 4l6 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M4 8m0 2a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2z",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M14 8m0 2a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v2a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2z",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "SquareTerminal": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M8 9l3 3l-3 3",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M13 15l3 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M3 4m0 2a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2z",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Star": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M12 17.75l-6.172 3.245l1.179 -6.873l-5 -4.867l6.9 -1l3.086 -6.253l3.086 6.253l6.9 1l-5 4.867l1.179 6.873z",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "StarFilled": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z",
+          "fill": true,
+          "strokeWidth": 0,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Steer": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M15 14l4 -4l-4 -4",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M19 10h-11a4 4 0 1 0 0 8h1",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Stop": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M17 4h-10a3 3 0 0 0 -3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3 -3v-10a3 3 0 0 0 -3 -3z",
+          "fill": true,
+          "strokeWidth": 0,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Sun": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M12 12m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M3 12h1m8 -9v1m8 8h1m-9 8v1m-6.4 -15.4l.7 .7m12.1 -.7l-.7 .7m0 11.4l.7 .7m-12.1 -.7l-.7 .7",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Tag": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M7.5 7.5m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M3 6v5.172a2 2 0 0 0 .586 1.414l7.71 7.71a2.41 2.41 0 0 0 3.408 0l5.592 -5.592a2.41 2.41 0 0 0 0 -3.408l-7.71 -7.71a2 2 0 0 0 -1.414 -.586h-5.172a3 3 0 0 0 -3 3z",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Target": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M12 12m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M12 12m-5 0a5 5 0 1 0 10 0a5 5 0 1 0 -10 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Terminal": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M5 7l5 5l-5 5",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M12 19l7 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Trash": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M4 7l16 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M10 11l0 6",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M14 11l0 6",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2 -2l1 -12",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M9 7v-3a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v3",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Type": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M4 20l3 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M14 20l7 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M6.9 15l6.9 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M10.2 6.3l5.8 13.7",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M5 20l6 -16l2 0l7 16",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "User": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Users": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M9 7m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M3 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M16 3.13a4 4 0 0 1 0 7.75",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M21 21v-2a4 4 0 0 0 -3 -3.85",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Warning": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M12 9v4",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0z",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M12 16h.01",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Wifi": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M12 18l.01 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M9.172 15.172a4 4 0 0 1 5.656 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M6.343 12.343a8 8 0 0 1 11.314 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M3.515 9.515c4.686 -4.687 12.284 -4.687 17 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "WifiOff": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M12 18l.01 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M9.172 15.172a4 4 0 0 1 5.656 0",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M6.343 12.343a7.963 7.963 0 0 1 3.864 -2.14m4.163 .155a7.965 7.965 0 0 1 3.287 2",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M3.515 9.515a12 12 0 0 1 3.544 -2.455m3.101 -.92a12 12 0 0 1 10.325 3.374",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        },
+        {
+          "d": "M3 3l18 18",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Wrench": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M7 10h3v-3l-3.5 -3.5a6 6 0 0 1 8 8l6 6a2 2 0 0 1 -3 3l-6 -6a6 6 0 0 1 -8 -8l3.5 3.5",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    },
+    "Zap": {
+      "width": 24,
+      "height": 24,
+      "paths": [
+        {
+          "d": "M13 3l0 7l6 0l-8 11l0 -7l-6 0l8 -11",
+          "fill": false,
+          "strokeWidth": 2,
+          "lineCap": "round",
+          "lineJoin": "round",
+          "fillRule": "nonzero"
+        }
+      ]
+    }
+  }
+}

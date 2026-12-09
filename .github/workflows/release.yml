@@ -1,0 +1,108 @@
+name: Release Plugin
+
+on:
+  push:
+    tags:
+      - '*/v*.*.*'
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Existing tag, e.g. appearance-paper/v1.0.2
+        required: true
+      publish_market:
+        description: Rebuild the marketplace in riffable/riffet
+        type: boolean
+        default: true
+
+concurrency:
+  group: release-${{ inputs.tag || github.ref_name }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+env:
+  TAG: ${{ inputs.tag || github.ref_name }}
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.TAG }}
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Install plugins with their own lockfile
+        # Their build sources (bundled into committed assets) are type-checked with the rest.
+        run: for lock in plugins/*/pnpm-lock.yaml; do pnpm --dir "$(dirname "$lock")" install --frozen-lockfile; done
+      - name: Install released Riffet CLI
+        run: |
+          host_version="$(node -p "require('./package.json').riffet.hostVersion")"
+          npm install --global "https://github.com/riffable/riffet/releases/download/v${host_version}/riffet-${host_version}.tgz"
+          riffet-server --version
+      - name: Validate plugin before release
+        run: |
+          plugin_name="${TAG%%/v*}"
+          node scripts/check-plugins.mjs "$plugin_name" --riffet riffet-server
+      - name: Pack plugin release artifact
+        id: pack
+        run: |
+          node scripts/release-plugin.mjs --tag "$TAG" --out build/release --meta build/meta.json --riffet riffet-server
+          {
+            echo "id=$(node -p "require('./build/meta.json').id")"
+            echo "name=$(node -p "require('./build/meta.json').name")"
+            echo "version=$(node -p "require('./build/meta.json').version")"
+            echo "archive_name=$(node -p "require('./build/meta.json').archiveName")"
+            echo "integrity=$(node -p "require('./build/meta.json').integrity")"
+          } >> "$GITHUB_OUTPUT"
+      - name: Create or verify GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PLUGIN_ID: ${{ steps.pack.outputs.id }}
+          PLUGIN_NAME: ${{ steps.pack.outputs.name }}
+          VERSION: ${{ steps.pack.outputs.version }}
+          ARCHIVE_NAME: ${{ steps.pack.outputs.archive_name }}
+          INTEGRITY: ${{ steps.pack.outputs.integrity }}
+        run: |
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            body="$(gh release view "$TAG" --json body --jq .body)"
+            recorded="$(printf '%s\n' "$body" | sed -n 's/^Integrity: `\(sha256-[0-9a-f]*\)`$/\1/p' | head -n 1)"
+            if [ -n "$recorded" ] && [ "$recorded" != "$INTEGRITY" ]; then
+              echo "::error::Release $TAG is already published with integrity $recorded, but this build produced $INTEGRITY. Bump the version instead."
+              exit 1
+            fi
+            if gh release view "$TAG" --json assets --jq '.assets[].name' | grep -Fxq "$ARCHIVE_NAME"; then
+              echo "Release $TAG already has $ARCHIVE_NAME with matching integrity ($INTEGRITY); keeping published assets."
+            else
+              gh release upload "$TAG" "build/release/$ARCHIVE_NAME" build/release/SHA256SUMS --clobber
+            fi
+          else
+            printf 'Official Riffet plugin release for `%s` (`plugins/%s`).\n\n- Version: `%s`\n- Archive: `%s`\nIntegrity: `%s`\n' \
+              "$PLUGIN_ID" "$PLUGIN_NAME" "$VERSION" "$ARCHIVE_NAME" "$INTEGRITY" > "$RUNNER_TEMP/notes.md"
+            gh release create "$TAG" "build/release/$ARCHIVE_NAME" build/release/SHA256SUMS \
+              --verify-tag \
+              --title "$PLUGIN_ID v$VERSION" \
+              --notes-file "$RUNNER_TEMP/notes.md"
+          fi
+      # The marketplace lists every release tagged <name>/vX.Y.Z (riffable/riffet site/plugins/registry, `releases`
+      # records), so publishing is a rebuild of its site. The token needs only Actions write on riffable/riffet;
+      # without it the new version is listed by the site's daily build.
+      - name: Rebuild the marketplace in riffable/riffet
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.publish_market }}
+        env:
+          GH_TOKEN: ${{ secrets.RIFFET_PAGES_TOKEN }}
+          MARKET_REPO: ${{ vars.MARKET_REPO || 'riffable/riffet' }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::notice::RIFFET_PAGES_TOKEN is not set; $MARKET_REPO lists this release at its next daily build."
+            exit 0
+          fi
+          gh workflow run pages.yml --repo "$MARKET_REPO" --ref main
+          echo "Requested a Pages build of $MARKET_REPO."

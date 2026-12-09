@@ -1,0 +1,43 @@
+{
+  "id": "riffet.speech-local",
+  "vendor": "riffet",
+  "name": "speech-local",
+  "apiVersion": 1,
+  "version": "1.0.1",
+  "defaultEnabled": false,
+  "title": {
+    "zh-Hans": "本机语音识别",
+    "en": "Local speech recognition"
+  },
+  "description": {
+    "zh-Hans": "在服务器上把语音识别成文字，引擎和模型在插件页下载。",
+    "en": "Turns speech into text on the server; the engine and models are downloaded on the plugin page."
+  },
+  "contributes": {
+    "speechRecognizer": {
+      "title": {
+        "zh-Hans": "本机语音识别",
+        "en": "Local speech recognition"
+      }
+    },
+    "page": {
+      "title": {
+        "zh-Hans": "模型",
+        "en": "Models"
+      }
+    }
+  },
+  "entries": {
+    "server": "server/index.mjs"
+  },
+  "hostApi": {
+    "server": "^1"
+  },
+  "capabilities": [
+    "network"
+  ],
+  "activation": [
+    "startup"
+  ],
+  "requiresTrustedHost": true
+}
