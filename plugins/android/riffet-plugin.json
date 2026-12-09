@@ -4,7 +4,7 @@
   "name": "android",
   "apiVersion": 1,
   "defaultEnabled": true,
-  "version": "0.6.3",
+  "version": "0.6.4",
   "title": {
     "zh-Hans": "Android 构建",
     "en": "Android Build"
@@ -50,6 +50,7 @@
           "en": "Android"
         },
         "icon": {
+          "svg": "assets/build.svg",
           "sfSymbol": "iphone"
         },
         "locations": [
@@ -77,6 +78,7 @@
           "en": "Logcat"
         },
         "icon": {
+          "svg": "assets/logcat.svg",
           "sfSymbol": "text.page"
         },
         "locations": [
@@ -104,6 +106,7 @@
           "en": "Configs"
         },
         "icon": {
+          "svg": "assets/configurations.svg",
           "sfSymbol": "list.bullet.rectangle"
         },
         "locations": [
