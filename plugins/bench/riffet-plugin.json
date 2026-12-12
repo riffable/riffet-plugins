@@ -1,0 +1,40 @@
+{
+  "id": "riffet.bench",
+  "vendor": "riffet",
+  "name": "bench",
+  "apiVersion": 1,
+  "version": "0.3.1",
+  "defaultEnabled": false,
+  "title": { "zh-Hans": "Riffet Bench", "en": "Riffet Bench" },
+  "description": {
+    "zh-Hans": "用 Riffet 历史案例比较模型的交付质量、耗时和成本，保存个人盲评。",
+    "en": "Compare quality, time and cost on Riffet engineering cases and keep personal blind reviews."
+  },
+  "entries": { "server": "server/index.mjs", "web": "web/index.js" },
+  "requiresTrustedHost": true,
+  "hostApi": { "server": "^1", "web": "^1" },
+  "activation": ["view", "command", "startup"],
+  "capabilities": ["projects.read"],
+  "contributes": {
+    "page": { "title": { "zh-Hans": "评测概况", "en": "Overview" } },
+    "views": [
+      {
+        "id": "riffet.bench/main",
+        "title": { "zh-Hans": "Riffet Bench", "en": "Riffet Bench" },
+        "locations": ["main"],
+        "clients": ["web"],
+        "instances": "single",
+        "requires": ["bridge.plugin.query", "bridge.commands.execute", "ui.controls", "ui.modelPicker", "ui.progress"]
+      }
+    ],
+    "queries": [{ "id": "riffet.bench/read", "title": { "zh-Hans": "评测数据", "en": "Results" } }],
+    "commands": [
+      {
+        "id": "riffet.bench/change",
+        "scope": "global",
+        "title": { "zh-Hans": "更新评测", "en": "Update evaluation" },
+        "params": [{ "key": "payload", "kind": "text", "label": { "zh-Hans": "操作", "en": "Action" }, "required": true }]
+      }
+    ]
+  }
+}

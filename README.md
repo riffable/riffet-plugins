@@ -20,6 +20,7 @@ Each plugin is versioned and released independently here and distributed through
 
 | Plugin | ID | Description | Marketplace |
 | --- | --- | --- | --- |
+| [`plugins/bench`](plugins/bench) | `riffet.bench` | Local model evaluation on historical Riffet engineering cases | — |
 | [`plugins/appearance-paper`](plugins/appearance-paper) | `riffet.appearance-paper` | Paper color palette, Inter UI font, paper grain background, and preset | [View](https://riffable.github.io/riffet/plugins/#/riffet.appearance-paper) |
 | [`plugins/litellm`](plugins/litellm) | `riffet.litellm` | LiteLLM Proxy gateway adapter and key budget usage | [View](https://riffable.github.io/riffet/plugins/#/riffet.litellm) |
 | [`plugins/share-s3`](plugins/share-s3) | `riffet.share-s3` | Share publisher for S3-compatible object storage (S3, R2, MinIO) | [View](https://riffable.github.io/riffet/plugins/#/riffet.share-s3) |

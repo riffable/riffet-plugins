@@ -20,6 +20,7 @@ riffet plugin install <id>
 
 | 目录 | 插件 ID | 说明 | 插件市场 |
 | --- | --- | --- | --- |
+| [`plugins/bench`](plugins/bench) | `riffet.bench` | 用 Riffet 历史工程案例在本机比较模型和评审结果 | — |
 | [`plugins/appearance-paper`](plugins/appearance-paper) | `riffet.appearance-paper` | 纸墨配色、Inter 字体、纸纹背景与预设 | [查看](https://riffable.github.io/riffet/plugins/#/riffet.appearance-paper) |
 | [`plugins/litellm`](plugins/litellm) | `riffet.litellm` | LiteLLM Proxy 网关适配器与 Key 预算额度 | [查看](https://riffable.github.io/riffet/plugins/#/riffet.litellm) |
 | [`plugins/share-s3`](plugins/share-s3) | `riffet.share-s3` | 发布会话分享到 S3 兼容对象存储（S3、R2、MinIO） | [查看](https://riffable.github.io/riffet/plugins/#/riffet.share-s3) |

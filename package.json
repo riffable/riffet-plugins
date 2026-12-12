@@ -22,6 +22,7 @@
     "@riffet/plugin-web": "https://github.com/riffable/riffet/releases/download/v0.11.0/riffet-plugin-web-1.0.0.tgz",
     "@types/mdast": "4.0.4",
     "@types/node": "^24.0.0",
+    "@types/react": "19.3.0",
     "remark-gfm": "4.0.1",
     "remark-parse": "11.0.0",
     "tsx": "4.20.3",
