@@ -27,6 +27,7 @@ riffet plugin install <id>
 | [`plugins/android`](plugins/android) | `riffet.android` | Android Gradle 构建、运行配置、设备工具与 Logcat 视图 | [查看](https://riffable.github.io/riffet/plugins/#/riffet.android) |
 | [`plugins/speech-local`](plugins/speech-local) | `riffet.speech-local` | 基于 sherpa-onnx 的服务器本机离线语音识别 | [查看](https://riffable.github.io/riffet/plugins/#/riffet.speech-local) |
 | [`plugins/channel-telegram`](plugins/channel-telegram) | `riffet.channel-telegram` | Telegram 机器人 IM 通道（流式回复、话题与内联按钮） | [查看](https://riffable.github.io/riffet/plugins/#/riffet.channel-telegram) |
+| [`plugins/mobile-turn-game`](plugins/mobile-turn-game) | `riffet.mobile-turn-game` | 回合制卡牌游戏操作：0–999 坐标网格、高清局部裁切与炉石/斗地主/麻将模板 | [查看](https://riffable.github.io/riffet/plugins/#/riffet.mobile-turn-game) |
 | [`plugins/avatars-dicebear`](plugins/avatars-dicebear) | `riffet.avatars-dicebear` | 11 套 CC0 协议的 DiceBear 随机头像风格 | [查看](https://riffable.github.io/riffet/plugins/#/riffet.avatars-dicebear) |
 | [`plugins/icon-packs`](plugins/icon-packs) | `riffet.icon-packs` | 7 套单色图标包（Phosphor、Tabler、Material Symbols、Fluent、Octicons、MDI、Remix Icon） | — |
 | [`plugins/diagrams`](plugins/diagrams) | `riffet.diagrams` | D2、PlantUML、Graphviz 与 Vega / Vega-Lite 离线图表渲染 | — |

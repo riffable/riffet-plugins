@@ -27,6 +27,7 @@ Each plugin is versioned and released independently here and distributed through
 | [`plugins/android`](plugins/android) | `riffet.android` | Gradle build, run configurations, device tools, and Logcat views | [View](https://riffable.github.io/riffet/plugins/#/riffet.android) |
 | [`plugins/speech-local`](plugins/speech-local) | `riffet.speech-local` | Offline server speech recognition powered by sherpa-onnx | [View](https://riffable.github.io/riffet/plugins/#/riffet.speech-local) |
 | [`plugins/channel-telegram`](plugins/channel-telegram) | `riffet.channel-telegram` | Telegram Bot IM channel with streaming drafts, topics, and inline actions | [View](https://riffable.github.io/riffet/plugins/#/riffet.channel-telegram) |
+| [`plugins/mobile-turn-game`](plugins/mobile-turn-game) | `riffet.mobile-turn-game` | Turn-based card game play with a 0–999 grid, HD ROI crops, and Hearthstone / Dou Dizhu / Mahjong templates | [View](https://riffable.github.io/riffet/plugins/#/riffet.mobile-turn-game) |
 | [`plugins/avatars-dicebear`](plugins/avatars-dicebear) | `riffet.avatars-dicebear` | 11 CC0 DiceBear generated avatar styles for personal profiles | [View](https://riffable.github.io/riffet/plugins/#/riffet.avatars-dicebear) |
 | [`plugins/icon-packs`](plugins/icon-packs) | `riffet.icon-packs` | 7 monochrome icon packs (Phosphor, Tabler, Material Symbols, Fluent, Octicons, MDI, Remix Icon) | — |
 | [`plugins/diagrams`](plugins/diagrams) | `riffet.diagrams` | Offline diagram renderers for D2, PlantUML, Graphviz, and Vega / Vega-Lite | — |

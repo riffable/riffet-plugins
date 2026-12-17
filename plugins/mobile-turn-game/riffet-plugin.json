@@ -1,0 +1,45 @@
+{
+  "id": "riffet.mobile-turn-game",
+  "vendor": "riffet",
+  "name": "mobile-turn-game",
+  "apiVersion": 1,
+  "version": "0.1.0",
+  "defaultEnabled": true,
+  "title": {
+    "zh-Hans": "回合制卡牌游戏",
+    "en": "Turn-based Card Games"
+  },
+  "description": {
+    "zh-Hans": "观察棋盘、等待回合、按 0–999 坐标出牌，内置炉石/斗地主/麻将模板；需在手机应用权限中允许对应游戏。",
+    "en": "Observe boards, wait for turns and play cards on the 0–999 grid, with built-in Hearthstone, Dou Dizhu and Mahjong templates."
+  },
+  "contributes": {
+    "agentTools": [
+      {
+        "id": "riffet.mobile-turn-game/turn-game",
+        "toolPrefix": "game_",
+        "title": {
+          "zh-Hans": "卡牌对局",
+          "en": "Card Game"
+        },
+        "description": {
+          "zh-Hans": "棋盘网格、回合等待与出牌动作",
+          "en": "Board grid, turn waiting and card actions"
+        },
+        "icon": {
+          "sfSymbol": "rectangle.grid.3x2"
+        }
+      }
+    ]
+  },
+  "entries": {
+    "server": "server/index.mjs"
+  },
+  "hostApi": {
+    "server": "^1"
+  },
+  "activation": [
+    "startup"
+  ],
+  "requiresTrustedHost": true
+}
