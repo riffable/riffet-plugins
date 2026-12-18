@@ -2,8 +2,9 @@
   "id": "riffet.avatars-dicebear",
   "vendor": "riffet",
   "name": "avatars-dicebear",
+  "icon": { "svg": "assets/brand.svg" },
   "apiVersion": 1,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "defaultEnabled": true,
   "title": {
     "zh-Hans": "DiceBear 头像风格",
