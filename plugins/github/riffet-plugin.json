@@ -1,0 +1,197 @@
+{
+  "id": "riffet.github",
+  "vendor": "riffet",
+  "name": "github",
+  "apiVersion": 1,
+  "version": "0.4.0",
+  "defaultEnabled": true,
+  "title": {
+    "zh-Hans": "GitHub",
+    "en": "GitHub"
+  },
+  "description": {
+    "zh-Hans": "接入本机 gh 真实账号：动态、收藏、仓库、原生 README 浏览、多源发现 Feed 与 Star 操作。",
+    "en": "Real GitHub account via local gh CLI: Pulse, Stars, Repos, native README viewer, multi-source discovery feed and starring."
+  },
+  "icon": {
+    "svg": "assets/icon.svg"
+  },
+  "hostApi": {
+    "server": "^1",
+    "web": "^1"
+  },
+  "activation": [
+    "startup",
+    "view",
+    "command"
+  ],
+  "entries": {
+    "server": "server/index.mjs",
+    "web": "web/index.js"
+  },
+  "capabilities": [
+    "network"
+  ],
+  "contributes": {
+    "page": {
+      "title": {
+        "zh-Hans": "账号与数据源",
+        "en": "Account & Sources"
+      }
+    },
+    "queries": [
+      {
+        "id": "riffet.github/account",
+        "title": {
+          "zh-Hans": "GitHub 账号总览",
+          "en": "GitHub account overview"
+        }
+      },
+      {
+        "id": "riffet.github/discover",
+        "title": {
+          "zh-Hans": "多源发现聚合 Feed",
+          "en": "Multi-source discovery feed"
+        }
+      },
+      {
+        "id": "riffet.github/repo-detail",
+        "title": {
+          "zh-Hans": "仓库详情",
+          "en": "Repository detail"
+        }
+      },
+      {
+        "id": "riffet.github/repo-file",
+        "title": {
+          "zh-Hans": "仓库目录与文件内容",
+          "en": "Repository directory and file content"
+        }
+      },
+      {
+        "id": "riffet.github/owner",
+        "title": {
+          "zh-Hans": "用户或组织主页",
+          "en": "User or organization profile"
+        }
+      },
+      {
+        "id": "riffet.github/proxy-image",
+        "title": {
+          "zh-Hans": "README 图片安全代理",
+          "en": "README image proxy"
+        }
+      },
+      {
+        "id": "riffet.github/prefs",
+        "title": {
+          "zh-Hans": "本地备注与筛选偏好",
+          "en": "Local notes and preferences"
+        }
+      }
+    ],
+    "commands": [
+      {
+        "id": "riffet.github/star",
+        "title": {
+          "zh-Hans": "收藏或取消收藏仓库",
+          "en": "Star or unstar repository"
+        },
+        "scope": "global",
+        "params": [
+          {
+            "key": "repoId",
+            "label": {
+              "zh-Hans": "仓库",
+              "en": "Repository"
+            },
+            "kind": "text",
+            "required": true
+          },
+          {
+            "key": "starred",
+            "label": {
+              "zh-Hans": "是否收藏",
+              "en": "Starred"
+            },
+            "kind": "boolean",
+            "required": true
+          }
+        ]
+      },
+      {
+        "id": "riffet.github/read-notification",
+        "title": {
+          "zh-Hans": "标记通知已读",
+          "en": "Mark notification as read"
+        },
+        "scope": "global",
+        "params": [
+          {
+            "key": "threadId",
+            "label": {
+              "zh-Hans": "通知 ID",
+              "en": "Notification thread ID"
+            },
+            "kind": "text",
+            "required": false
+          },
+          {
+            "key": "all",
+            "label": {
+              "zh-Hans": "全部已读",
+              "en": "Mark all read"
+            },
+            "kind": "boolean",
+            "required": false
+          }
+        ]
+      },
+      {
+        "id": "riffet.github/save-prefs",
+        "title": {
+          "zh-Hans": "保存备注与偏好",
+          "en": "Save notes and preferences"
+        },
+        "scope": "global",
+        "params": [
+          {
+            "key": "patch",
+            "label": {
+              "zh-Hans": "偏好更新内容",
+              "en": "Preferences patch"
+            },
+            "kind": "text",
+            "required": true
+          }
+        ]
+      }
+    ],
+    "views": [
+      {
+        "id": "riffet.github/main",
+        "title": {
+          "zh-Hans": "GitHub",
+          "en": "GitHub"
+        },
+        "icon": {
+          "svg": "assets/icon.svg",
+          "sfSymbol": "chevron.left.forwardslash.chevron.right"
+        },
+        "locations": [
+          "main"
+        ],
+        "clients": [
+          "web"
+        ],
+        "instances": "single",
+        "requires": [
+          "ui.controls",
+          "bridge.plugin.query",
+          "bridge.commands.execute",
+          "bridge.navigation.openExternal"
+        ]
+      }
+    ]
+  }
+}

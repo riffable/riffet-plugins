@@ -29,6 +29,7 @@ Each plugin is versioned and released independently here and distributed through
 | [`plugins/channel-telegram`](plugins/channel-telegram) | `riffet.channel-telegram` | Telegram Bot IM channel with streaming drafts, topics, and inline actions | [View](https://riffable.github.io/riffet/plugins/#/riffet.channel-telegram) |
 | [`plugins/mobile-turn-game`](plugins/mobile-turn-game) | `riffet.mobile-turn-game` | Turn-based card game play with a 0–999 grid, HD ROI crops, and Hearthstone / Dou Dizhu / Mahjong templates | [View](https://riffable.github.io/riffet/plugins/#/riffet.mobile-turn-game) |
 | [`plugins/avatars-dicebear`](plugins/avatars-dicebear) | `riffet.avatars-dicebear` | 11 CC0 DiceBear generated avatar styles for personal profiles | [View](https://riffable.github.io/riffet/plugins/#/riffet.avatars-dicebear) |
+| [`plugins/github`](plugins/github) | `riffet.github` | GitHub workbench via local `gh` CLI: Pulse, Stars, Repos, native README viewer, and multi-source discovery feed | [View](https://riffable.github.io/riffet/plugins/#/riffet.github) |
 | [`plugins/icon-packs`](plugins/icon-packs) | `riffet.icon-packs` | 7 monochrome icon packs (Phosphor, Tabler, Material Symbols, Fluent, Octicons, MDI, Remix Icon) | — |
 | [`plugins/diagrams`](plugins/diagrams) | `riffet.diagrams` | Offline diagram renderers for D2, PlantUML, Graphviz, and Vega / Vega-Lite | — |
 | [`plugins/request-recorder`](plugins/request-recorder) | `riffet.request-recorder` | Model gateway request/response recorder *(unlisted pending host runtime hook support)* | — |
