@@ -3,17 +3,20 @@
   "vendor": "riffet",
   "name": "speech-local",
   "apiVersion": 1,
-  "version": "1.0.1",
+  "version": "1.1.0",
   "defaultEnabled": false,
   "title": {
     "zh-Hans": "本机语音识别",
     "en": "Local speech recognition"
   },
   "description": {
-    "zh-Hans": "在服务器上把语音识别成文字，引擎和模型在插件页下载。",
-    "en": "Turns speech into text on the server; the engine and models are downloaded on the plugin page."
+    "zh-Hans": "本机实时听写，可选用本机或互联机器上的模型提高准确率。",
+    "en": "Local dictation with optional second-pass recognition here or on a linked server."
   },
   "contributes": {
+    "queries": [
+      { "id": "riffet.speech-local/enhance", "title": { "zh-Hans": "增强识别", "en": "Enhanced recognition" } }
+    ],
     "speechRecognizer": {
       "title": {
         "zh-Hans": "本机语音识别",

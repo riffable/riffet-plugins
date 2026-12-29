@@ -187,7 +187,7 @@ async function treeSize(path: string): Promise<number> {
 interface Check { algorithm: 'sha256' | 'sha512'; encoding: 'hex' | 'base64'; expected: string }
 
 /** Streams `url` to `file`, counting into `task`, whose `total` the caller set from the pins; a hash that differs from the pin throws and the caller removes the directory. */
-async function download(url: string, file: string, check: Check, task: Task): Promise<void> {
+export async function download(url: string, file: string, check: Check, task: Pick<Task, 'controller' | 'received'>): Promise<void> {
   const host = new URL(url).host;
   let response: Response;
   try {

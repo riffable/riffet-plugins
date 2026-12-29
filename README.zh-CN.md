@@ -26,6 +26,7 @@ riffet plugin install <id>
 | [`plugins/share-s3`](plugins/share-s3) | `riffet.share-s3` | 发布会话分享到 S3 兼容对象存储（S3、R2、MinIO） | [查看](https://riffable.github.io/riffet/plugins/#/riffet.share-s3) |
 | [`plugins/android`](plugins/android) | `riffet.android` | Android Gradle 构建、运行配置、设备工具与 Logcat 视图 | [查看](https://riffable.github.io/riffet/plugins/#/riffet.android) |
 | [`plugins/speech-local`](plugins/speech-local) | `riffet.speech-local` | 基于 sherpa-onnx 的服务器本机离线语音识别 | [查看](https://riffable.github.io/riffet/plugins/#/riffet.speech-local) |
+| [`plugins/speech-qwen`](plugins/speech-qwen) | `riffet.speech-qwen` | 在本机或互联机器上部署 Qwen3-ASR 增强听写 | — |
 | [`plugins/channel-telegram`](plugins/channel-telegram) | `riffet.channel-telegram` | Telegram 机器人 IM 通道（流式回复、话题与内联按钮） | [查看](https://riffable.github.io/riffet/plugins/#/riffet.channel-telegram) |
 | [`plugins/mobile-turn-game`](plugins/mobile-turn-game) | `riffet.mobile-turn-game` | 回合制卡牌游戏操作：0–999 坐标网格、高清局部裁切与炉石/斗地主/麻将模板 | [查看](https://riffable.github.io/riffet/plugins/#/riffet.mobile-turn-game) |
 | [`plugins/avatars-dicebear`](plugins/avatars-dicebear) | `riffet.avatars-dicebear` | 11 套 CC0 协议的 DiceBear 随机头像风格 | [查看](https://riffable.github.io/riffet/plugins/#/riffet.avatars-dicebear) |

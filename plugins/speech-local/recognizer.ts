@@ -57,7 +57,12 @@ export class LocalRecognizer implements SpeechRecognizer {
     return { ready: true, streaming: installed.includes('zipformer') };
   }
 
-  async open(options: SpeechSessionOptions): Promise<SpeechSession> {
+  async rescore(pcm: Int16Array, language: string, signal: AbortSignal): Promise<string> {
+    const session = await this.open({ language, signal, onPartial() {} }, pcm);
+    return session.finish();
+  }
+
+  async open(options: SpeechSessionOptions, sentence?: Int16Array): Promise<SpeechSession> {
     const status = await this.status();
     if (!status.ready) throw this.host.error('SPEECH_NOT_READY', status.reason, 409);
     const child = await this.worker();
@@ -65,7 +70,7 @@ export class LocalRecognizer implements SpeechRecognizer {
     const pending: Pending = { onPartial: options.onPartial, samples: 0 };
     this.sessions.set(id, pending);
     clearTimeout(this.idleTimer);
-    child.send({ t: 'open', id, language: options.language });
+    if (!sentence) child.send({ t: 'open', id, language: options.language });
 
     const release = () => {
       this.sessions.delete(id);
@@ -92,7 +97,8 @@ export class LocalRecognizer implements SpeechRecognizer {
         if (pending.failure) return reject(pending.failure);
         if (!this.sessions.has(id)) return reject(new Error('aborted'));
         pending.waiter = { resolve: (text) => { options.signal.removeEventListener('abort', abort); resolve(text); }, reject };
-        this.child?.send({ t: 'finish', id });
+        if (sentence) child.send({ t: 'rescore', id, pcm: sentence, language: options.language });
+        else child.send({ t: 'finish', id });
       }),
     };
   }

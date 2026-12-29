@@ -1,0 +1,22 @@
+{
+  "id": "riffet.speech-qwen",
+  "vendor": "riffet",
+  "name": "speech-qwen",
+  "apiVersion": 1,
+  "version": "1.0.0",
+  "defaultEnabled": false,
+  "title": { "zh-Hans": "Qwen 语音识别", "en": "Qwen speech recognition" },
+  "description": {
+    "zh-Hans": "在这台机器上运行 Qwen3-ASR，为本机语音识别提供增强模型。",
+    "en": "Run Qwen3-ASR on this machine as an enhancement for Local speech recognition."
+  },
+  "requires": [{ "id": "riffet.speech-local" }],
+  "contributes": {
+    "page": { "title": { "zh-Hans": "模型", "en": "Models" } }
+  },
+  "entries": { "server": "server/index.mjs" },
+  "hostApi": { "server": "^1" },
+  "capabilities": ["network"],
+  "activation": ["startup"],
+  "requiresTrustedHost": true
+}

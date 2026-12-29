@@ -219,6 +219,11 @@ process.on('message', function (message) {
   const session = state.sessions.get(message.id);
   try {
     if (message.t === 'init') { state.config = message; return; }
+    // A peer already cut the sentence. Decode it once, without another VAD or streaming pass.
+    if (message.t === 'rescore') {
+      const text = decodeSentence(languageOf(message.language), toFloat(message.pcm));
+      return send({ t: 'final', id: message.id, segments: [{ text, final: true }] });
+    }
     if (message.t === 'open') return open(message.id, message.language);
     if (message.t === 'abort') { state.sessions.delete(message.id); return; }
     if (!session) return;

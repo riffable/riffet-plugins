@@ -3,6 +3,7 @@
 // drawn as meters; the page reads again each second meanwhile.
 
 import type { PluginPage, PluginPageButton, PluginPageItem, PluginPageProvider } from '@riffet/plugin-api';
+import type { Targets } from './targets.js';
 import { enginePlatform, type InstallError, type InstallKind, type Installer } from './install.js';
 import { ENGINE_VERSION, MODELS, type ModelId } from './pins.js';
 
@@ -50,7 +51,7 @@ function describe(failure: InstallError, words: Words): string {
   }
 }
 
-export function speechLocalPage(installer: Installer): PluginPageProvider {
+export function speechLocalPage(installer: Installer, targets: Targets): PluginPageProvider {
   const sizes = Object.fromEntries(MODELS.map(pin => [pin.id, pin.files.reduce((sum, file) => sum + file.bytes, 0)])) as Record<ModelId, number>;
 
   const button = (kind: InstallKind, name: string, label: string, extra: Partial<PluginPageButton> = {}): PluginPageButton =>
@@ -113,12 +114,14 @@ export function speechLocalPage(installer: Installer): PluginPageProvider {
         sections: [
           // The page's tab is already called 模型.
           { id: 'models', footer: words.modelsFooter, items: models },
+          ...targets.sections(words === ZH),
           { id: 'engine', title: words.engine, items: [engine] },
         ],
         refreshMs: installer.busy() ? 1000 : undefined,
       };
     },
-    async run(_context, action, item) {
+    async run({ locale }, action, item) {
+      if (action.startsWith('enhance.')) return targets.run(action, item, locale.toLowerCase().startsWith('zh'));
       if (action === 'engine.install') installer.start('engine');
       else if (action === 'engine.delete') await installer.remove('engine');
       else if (action === 'engine.cancel') installer.cancel('engine');
