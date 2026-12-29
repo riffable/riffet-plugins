@@ -1,11 +1,11 @@
-# Qwen speech recognition
+# Qwen ASR Engine
 
 Deploy [Qwen3-ASR 1.7B](https://huggingface.co/Qwen/Qwen3-ASR-1.7B-hf/tree/bcd2b5b7f32b480ab5790554cfa8347f246a14f3) on a computer running Riffet. Local speech recognition on the entry server still streams the preview. Qwen transcribes the audio again. The entry server keeps its local result on failure or timeout.
 
 ## Set up the model
 
-1. On the machine that will run Qwen, install and enable Local speech recognition 1.1.0 or later and Qwen speech recognition as trusted plugins. The entry server also needs at least one local speech model.
-2. Install [uv](https://docs.astral.sh/uv/getting-started/installation/) where the Riffet service can find it. Open **Qwen speech recognition → Models** and choose CPU or CUDA. Allow 4.1 GB for the model plus space for Python and PyTorch. The plugin verifies the files and runs a test decode.
+1. On the machine that will run Qwen, install and enable Local speech recognition 1.1.0 or later and Qwen ASR Engine as trusted plugins. The entry server also needs at least one local speech model.
+2. Install [uv](https://docs.astral.sh/uv/getting-started/installation/) where the Riffet service can find it. Open **Qwen ASR Engine → Models** and choose CPU or CUDA. Allow 4.1 GB for the model plus space for Python and PyTorch. The plugin verifies the files and runs a test decode.
 3. Select Qwen3-ASR under **Local speech recognition → Models** on the entry server. For a different machine, link the servers first. Under **Share enhancement models** on the machine running Qwen, allow the entry server. On the entry server, choose **Find models**. Selecting a linked machine sends audio there.
 
 ## Runtime and removal

@@ -1,11 +1,11 @@
-# Qwen 语音识别
+# Qwen ASR 引擎
 
 在运行 Riffet 的电脑上部署 [Qwen3-ASR 1.7B](https://huggingface.co/Qwen/Qwen3-ASR-1.7B-hf/tree/bcd2b5b7f32b480ab5790554cfa8347f246a14f3)。听写时仍由入口服务器上的「本机语音识别」实时出字。增强识别使用录音重新转写，超时或失败时保留本机结果。
 
 ## 在哪台机器上安装
 
-1. 在运行模型的电脑上安装并启用「本机语音识别」1.1.0 或更高版本和「Qwen 语音识别」。两者都要信任安装。入口服务器还需要至少一个本机模型。
-2. 在这台电脑上安装 [uv](https://docs.astral.sh/uv/getting-started/installation/)，确保 Riffet 服务能找到它。打开「Qwen 语音识别 → 模型」，选择 CPU 或 CUDA。模型约 4.1 GB，Python 和 PyTorch 另占空间。插件会校验文件并做一次试运行。
+1. 在运行模型的电脑上安装并启用「本机语音识别」1.1.0 或更高版本和「Qwen ASR 引擎」。两者都要信任安装。入口服务器还需要至少一个本机模型。
+2. 在这台电脑上安装 [uv](https://docs.astral.sh/uv/getting-started/installation/)，确保 Riffet 服务能找到它。打开「Qwen ASR 引擎 → 模型」，选择 CPU 或 CUDA。模型约 4.1 GB，Python 和 PyTorch 另占空间。插件会校验文件并做一次试运行。
 3. 在入口服务器的「本机语音识别 → 模型」中选择 Qwen3-ASR。如果两台机器不同，先互联，在运行模型一端的「共享增强模型」中允许入口使用，再从入口「查找模型」。选用另一台机器时，录音会发到那里。
 
 ## 运行和删除

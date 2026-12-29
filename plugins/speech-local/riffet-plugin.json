@@ -3,7 +3,7 @@
   "vendor": "riffet",
   "name": "speech-local",
   "apiVersion": 1,
-  "version": "1.1.0",
+  "version": "1.1.1",
   "defaultEnabled": false,
   "title": {
     "zh-Hans": "本机语音识别",

@@ -19,7 +19,7 @@ Both is best: Zipformer shows the words as you speak, and SenseVoice corrects ea
 
 Choose a second model on the Models page. Dictation still previews locally. When recording ends, a complete second pass replaces the transcript. An offline model, restart, timeout or empty segment keeps the full local result.
 
-- For this machine, deploy a model in an extension such as Qwen speech recognition, then select it here.
+- For this machine, deploy a model in an extension such as Qwen ASR Engine, then select it here.
 - For another machine, update Riffet and enable Local speech recognition there. Download SenseVoice or deploy an extension model there. Allow the entry server inbound access and grant it access under Share enhancement models. On the entry server, choose Find models beside the machine and select a model. The entry still needs a local model.
 - The target host must identify linked callers of plugin queries. Access covers all deployed enhancement models. Audio travels in segments. Segments sent before cancellation may already have been processed. Revoke access on the target. Pairing again requires new consent.
 

@@ -3,9 +3,9 @@
   "vendor": "riffet",
   "name": "speech-qwen",
   "apiVersion": 1,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "defaultEnabled": false,
-  "title": { "zh-Hans": "Qwen 语音识别", "en": "Qwen speech recognition" },
+  "title": { "zh-Hans": "Qwen ASR 引擎", "en": "Qwen ASR Engine" },
   "description": {
     "zh-Hans": "在这台机器上运行 Qwen3-ASR，为本机语音识别提供增强模型。",
     "en": "Run Qwen3-ASR on this machine as an enhancement for Local speech recognition."
